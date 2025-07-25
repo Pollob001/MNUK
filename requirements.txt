@@ -5,7 +5,7 @@ pyyaml
 albumentations
 tqdm
 tensorboardX
-# mmcv-full==1.2.7
+mmcv-full==1.2.7
 numpy
 opencv-python
 perceptual==0.1

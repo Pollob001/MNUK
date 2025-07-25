@@ -1,0 +1,121 @@
+#PBS    -N   A2C2F_busi
+#PBS    -o  /ghome/aynulislam/Ablation_KNM_UNet/$PBS_JOBID.out
+#PBS    -e  /ghome/aynulislam/Ablation_KNM_UNet/$PBS_JOBID.err
+#PBS    -l nodes=1:gpus=1:A
+#PBS    -r y
+cd $PBS_O_WORKDIR
+echo Time is `date`
+echo Directory is $PWD
+echo This job runs on following nodes:
+echo -n "Node:"
+cat $PBS_NODEFILE
+echo -n "Gpus:"
+cat $PBS_GPUFILE
+echo "CUDA_VISIBLE_DEVICES:"$CUDA_VISIBLE_DEVICES
+
+startdocker -D /gdata/aynulislam/SEGDATASET -P /ghome/aynulislam/Ablation_KNM_UNet/ -u '-e HOME=/tmp --shm-size=32G' -c "python -u /ghome/aynulislam/Ablation_KNM_UNet/val.py" bit:5000/pollob_py3.9_segenv      
+
+     
+
+   
+
+     
+
+    
+
+    
+
+     
+
+    
+
+    
+
+
+      
+
+
+       
+
+
+          
+
+
+
+     
+
+
+        
+
+
+         
+
+
+
+       
+
+
+
+           
+
+
+
+          
+
+        
+
+
+
+
+
+
+
+
+
+
+                
+
+
+
+        
+
+
+
+
+
+
+
+
+                  
+
+
+
+                                          
+
+
+
+
+    
+
+
+     
+
+
+
+
+
+
+ 
+
+  
+
+  
+
+
+
+   
+
+   
+
+ 
+
