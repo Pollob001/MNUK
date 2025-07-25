@@ -36,5 +36,5 @@ Special thanks to the following repositories for their contributions:
 - [Convolutional-KANs](https://github.com/AntonioTepsich/Convolutional-KANs)
 - [U-Mamba](https://u-mamba.github.io/)
 
-Their work greatly influenced this project.
+Their work helped a lot in the development of this project.
 
