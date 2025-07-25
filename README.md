@@ -1,10 +1,7 @@
 # MNUK
 # Mamba Nested U-KAN for Medical Image Segmentation
 
-## Overview
 
-
----
 
 ## Installation
 
@@ -49,7 +46,6 @@ The dataset can be found [here](https://challenge.isic-archive.com/data).
 
 We also provide all the pre-processed datasets code. You can directly pre-processed and place them into the `data` directory.
 
-The resulting file structure is as follows:
 
 
 
