@@ -27,10 +27,8 @@ Follow these steps to get the project up and running:
    ```bash
    git clone https://github.com/yourusername/MNUK.git
    cd MNUK
-2.Install the required dependencies:
-pip install -r requirements.txt
-3. Train the model:
-python train.py
+   pip install -r requirements.txt
+   python train.py
 
 ## 📚 Data
 
