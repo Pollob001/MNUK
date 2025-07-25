@@ -24,3 +24,17 @@
    git clone https://github.com/yourusername/MNUK.git
    cd MNUK
 
+
+
+
+## Acknowledgments
+
+Special thanks to the following repositories for their contributions:
+
+- [KM_UNet](https://github.com/2760613195/KM_UNet)
+- [U-KAN](https://github.com/CUHK-AIM-Group/U-KAN?tab=readme-ov-file)
+- [Convolutional-KANs](https://github.com/AntonioTepsich/Convolutional-KANs)
+- [U-Mamba](https://u-mamba.github.io/)
+
+Their work greatly influenced this project.
+
