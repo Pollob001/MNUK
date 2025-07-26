@@ -47,6 +47,10 @@ The dataset can be found [here](https://challenge.isic-archive.com/data).
 We also provide all the pre-processed datasets code. You can directly pre-processed and place them into the `data` directory.
 
 
+## Pretrained Model and Validation Outputs
+
+The pretrained model and validation output files are not included in this repository due to size.  
+If you are interested in obtaining them, please feel free to contact us via email at [pollobiam@gmail.com].
 
 
 
