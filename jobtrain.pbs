@@ -1,0 +1,19 @@
+#!/bin/bash
+#PBS -N mnuk_train
+#PBS -o $PBS_JOBID.out
+#PBS -e $PBS_JOBID.err
+#PBS -l nodes=1:gpus=1
+# Example cluster job for training. Edit paths / docker image for your site.
+
+cd "$PBS_O_WORKDIR"
+echo "Time: $(date)"
+echo "Host: $(hostname)"
+echo "CUDA_VISIBLE_DEVICES=$CUDA_VISIBLE_DEVICES"
+
+# Example with startdocker (replace image / mounts as needed):
+# startdocker -D /path/to/SEGDATASET/ -P "$PBS_O_WORKDIR" \
+#   -u '-e HOME=/tmp --ipc=host' \
+#   -c "python -u $PBS_O_WORKDIR/train.py --arch MNUK --dataset BUSI --data_dir /path/to/SEGDATASET --output_dir $PBS_O_WORKDIR/outputs" \
+#   your_docker_image
+
+python -u train.py --arch MNUK --dataset BUSI

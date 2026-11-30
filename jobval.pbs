@@ -1,0 +1,19 @@
+#!/bin/bash
+#PBS -N mnuk_val
+#PBS -o $PBS_JOBID.out
+#PBS -e $PBS_JOBID.err
+#PBS -l nodes=1:gpus=1
+# Example cluster job for validation. Edit paths for your site.
+
+cd "$PBS_O_WORKDIR"
+echo "Time: $(date)"
+echo "Host: $(hostname)"
+echo "CUDA_VISIBLE_DEVICES=$CUDA_VISIBLE_DEVICES"
+
+# Example:
+# startdocker -D /path/to/SEGDATASET/ -P "$PBS_O_WORKDIR" \
+#   -u '-e HOME=/tmp --ipc=host' \
+#   -c "python -u $PBS_O_WORKDIR/val.py --name BUSI_MNUK_woDS --output_dir $PBS_O_WORKDIR/outputs" \
+#   your_docker_image
+
+python -u val.py --name BUSI_MNUK_woDS
