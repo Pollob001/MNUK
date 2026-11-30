@@ -183,7 +183,7 @@ MNUK/
 ---
 
 ## Acknowledgments
-
+We acknowledge the support of GPU cluster built by MCC Lab of Information Science and Technology Institution, USTC.
 This project builds on ideas and code from:
 
 - [KM_UNet](https://github.com/2760613195/KM_UNet)
